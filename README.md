@@ -2,6 +2,8 @@
 
 Welcome to my **Tic Tac Toe** project — a simple implementation of the classic game, adapted specifically for **macOS** users.
 
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://www.python.org/downloads/)
+
 ---
 
 ## 🧩 About the Project
