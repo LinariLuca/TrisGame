@@ -1,6 +1,6 @@
 # 🎮 Tic Tac Toe by Linari Luca
 
-Welcome to my **Tic Tac Toe** project — a simple implementation of the classic game, adapted specifically for **macOS** users.
+A simple, clean implementation of the classic **Tic Tac Toe** (Tris) with a window made with **Tkinter**, tuned for **macOS**.
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://www.python.org/downloads/)
 
@@ -8,27 +8,53 @@ Welcome to my **Tic Tac Toe** project — a simple implementation of the classic
 
 ## 🧩 About the Project
 
-In this project, I developed a Tic Tac Toe game using the **Tkinter** library.  
-The special feature of this version is that it addresses a **macOS compatibility issue**:  
-> On macOS, Tkinter does not allow the background color of a single button to be changed correctly.
+Two players take turns clicking the cells; the window shows whose turn it is, highlights the winning line (or the whole board in a tie) and keeps a **score** for X, O and ties.
 
-To work around this, I implemented a solution that **colors the button's border instead of its background**.
+The special feature of this version is a **macOS workaround**:
+> On macOS, Tkinter does not allow the background color of a single button to be changed.
+
+So the winning cells are highlighted by coloring their **border** instead of their background.
 
 ---
 
 ## 🚀 Features
 
-✅ Classic Tic Tac Toe gameplay  
-✅ Clean and minimal interface  
-✅ Compatible with **macOS**  
-✅ Simple workaround for Tkinter button color limitations  
+✅ Classic two-player game with the winning line highlighted
+✅ Score counter that survives the *Restart* button
+✅ Random starting player
+✅ The rules (`game.py`) are separate from the window (`TicTacToe.py`) and covered by tests, including a test that drives the real window
+
+---
+
+## 📂 Project Structure
+
+- **TicTacToe.py** – The Tkinter window: start the game from here
+- **game.py** – The rules of the game (no graphics)
+- **test_game.py** – Automated tests
 
 ---
 
 ## 💻 Requirements
 
-- Python 3.x
-- Tkinter (usually included in standard Python installations)
+- Python 3.8+ with Tkinter (included in the usual Python installations, no `pip install` needed)
+
+---
+
+## ⭐️ How to Run
+
+1. Clone this repository: `git clone https://github.com/LinariLuca/TrisGame.git`
+2. `cd TrisGame`
+3. `python3 TicTacToe.py`
+4. Click the cells and enjoy the game
+
+To run the tests: `python3 -m unittest -v`
+
+---
+
+## 📌 Future work / possible improvements
+
+1. Play against the computer
+2. A "best of 3" mode
 
 ---
 
@@ -37,13 +63,3 @@ To work around this, I implemented a solution that **colors the button's border 
 For questions, suggestions, or collaborations on this or **other larger projects**, feel free to reach out:
 
 📧 **luca.linari@gmail.com**
-
----
-
-## ⭐️ How to Run
-
-1. Clone this repository: https://github.com/LinariLuca/TrisGame.git
-2. Navigate to the project folder: cd tic-tac-toe
-3. Run the game: python TicTacToe.py
-4. Enjoy the game
-
